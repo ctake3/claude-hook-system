@@ -1,0 +1,18 @@
+{
+  "suggest-claude-md": {
+    "enabled": true,
+    "triggers": ["SessionEnd", "PreCompact"],
+    "description": "会話履歴を分析してCLAUDE.mdへの提案を生成",
+    "log_dir": "/tmp/claude-hooks",
+    "min_conversation_length": 5,
+    "command_file": ".claude/commands/suggest-claude-md.md"
+  },
+  "save-conversation": {
+    "enabled": true,
+    "triggers": ["SessionEnd"],
+    "description": "会話履歴を自動保存",
+    "save_dir": ".claude/conversations",
+    "format": "markdown",
+    "include_stats": true
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/core/hook-runner.sh",
+            "args": ["SessionEnd", "suggest-claude-md"]
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/core/hook-runner.sh",
+            "args": ["SessionEnd", "save-conversation"]
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/core/hook-runner.sh",
+            "args": ["PreCompact", "suggest-claude-md"]
+          }
+        ]
+      }
+    ]
+  }
+}

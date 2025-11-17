@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+logs/
+
+# Claude conversations (optional - remove if you want to track them)
+.claude/conversations/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Hook output
+/tmp/claude-hooks/
+
+# Environment
+.env
+.env.local
